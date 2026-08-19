@@ -1,5 +1,6 @@
 import { Container } from "@/components/ui/Container";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Stagger";
 
 type Step = { title: string; text: string };
 
@@ -20,9 +21,9 @@ export function StepsSection({
         <FadeIn className="mx-auto max-w-3xl">
           <h2 className="font-serif text-2xl text-navy sm:text-3xl">{title}</h2>
           {text && <p className="mt-4 text-base leading-relaxed text-navy/70">{text}</p>}
-          <ol className="mt-8 flex flex-col gap-6">
+          <StaggerGroup as="ol" className="mt-8 flex flex-col gap-6" staggerDelay={0.1}>
             {steps.map((step, i) => (
-              <li key={step.title} className="flex gap-4">
+              <StaggerItem key={step.title} as="li" className="flex gap-4">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-navy text-sm font-semibold text-gold">
                   {i + 1}
                 </span>
@@ -30,9 +31,9 @@ export function StepsSection({
                   <h3 className="font-serif text-lg text-navy">{step.title}</h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-navy/70">{step.text}</p>
                 </div>
-              </li>
+              </StaggerItem>
             ))}
-          </ol>
+          </StaggerGroup>
         </FadeIn>
       </Container>
     </section>

@@ -3,7 +3,7 @@ import { Stethoscope, Leaf, Sparkles, Syringe, Droplet } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Card } from "@/components/ui/Card";
-import { FadeIn } from "@/components/ui/FadeIn";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Stagger";
 
 const icons = [Sparkles, Syringe, Droplet, Leaf, Stethoscope];
 
@@ -15,13 +15,13 @@ export function ExpertiseGrid() {
     <section className="bg-ivory">
       <Container className="py-20 sm:py-28">
         <SectionHeading title={t("title")} subtitle={t("subtitle")} align="center" />
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <StaggerGroup className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((item, i) => (
-            <FadeIn key={item.title} delay={i * 0.08}>
+            <StaggerItem key={item.title}>
               <Card icon={icons[i]} title={item.title} description={item.description} />
-            </FadeIn>
+            </StaggerItem>
           ))}
-        </div>
+        </StaggerGroup>
       </Container>
     </section>
   );

@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Card } from "@/components/ui/Card";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Stagger";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { ContentSection } from "@/components/ui/ContentSection";
 import { StepsSection } from "@/components/ui/StepsSection";
@@ -71,9 +72,9 @@ export default async function AestheticMedicinePage({
           <h2 className="font-serif text-2xl text-navy sm:text-3xl">
             {t("treatments.title")}
           </h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <StaggerGroup className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {treatments.map((item, i) => (
-              <FadeIn key={item.title} delay={i * 0.07}>
+              <StaggerItem key={item.title}>
                 <Card
                   icon={treatmentIcons[i]}
                   title={item.title}
@@ -81,9 +82,9 @@ export default async function AestheticMedicinePage({
                   href={item.href}
                   linkLabel={tCommon("cta.learnMore")}
                 />
-              </FadeIn>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </Container>
       </section>
 
@@ -99,15 +100,19 @@ export default async function AestheticMedicinePage({
           <FadeIn className="mx-auto max-w-2xl text-center">
             <h2 className="font-serif text-2xl text-navy sm:text-3xl">{t("zones.title")}</h2>
           </FadeIn>
-          <div className="mx-auto mt-8 flex max-w-4xl flex-wrap justify-center gap-3">
-            {zones.map((zone, i) => (
-              <FadeIn key={zone} delay={i * 0.03}>
-                <span className="inline-block rounded-full border border-navy/15 bg-white/70 px-4 py-2 text-sm text-navy/80">
-                  {zone}
-                </span>
-              </FadeIn>
+          <StaggerGroup
+            className="mx-auto mt-8 flex max-w-4xl flex-wrap justify-center gap-3"
+            staggerDelay={0.03}
+          >
+            {zones.map((zone) => (
+              <StaggerItem
+                key={zone}
+                className="inline-block rounded-full border border-navy/15 bg-white/70 px-4 py-2 text-sm text-navy/80"
+              >
+                {zone}
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </Container>
       </section>
 

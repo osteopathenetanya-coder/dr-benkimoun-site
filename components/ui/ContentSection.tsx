@@ -1,6 +1,7 @@
 import { Check } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Stagger";
 
 export function ContentSection({
   title,
@@ -20,14 +21,22 @@ export function ContentSection({
           <h2 className="font-serif text-2xl text-navy sm:text-3xl">{title}</h2>
           <p className="mt-4 text-base leading-relaxed text-navy/70">{text}</p>
           {items && (
-            <ul className="mt-6 grid gap-3 sm:grid-cols-2">
+            <StaggerGroup
+              as="ul"
+              className="mt-6 grid gap-3 sm:grid-cols-2"
+              staggerDelay={0.05}
+            >
               {items.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-navy/80">
+                <StaggerItem
+                  key={item}
+                  as="li"
+                  className="flex items-start gap-2.5 text-sm text-navy/80"
+                >
                   <Check size={16} strokeWidth={2} className="mt-1 shrink-0 text-gold" />
                   <span>{item}</span>
-                </li>
+                </StaggerItem>
               ))}
-            </ul>
+            </StaggerGroup>
           )}
         </FadeIn>
       </Container>

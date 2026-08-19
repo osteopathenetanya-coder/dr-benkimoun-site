@@ -38,8 +38,8 @@ export function Header() {
               <Link
                 key={item.key}
                 href={item.href}
-                className={`font-sans text-sm transition-colors ${
-                  isActive ? "text-gold" : "text-navy/80 hover:text-gold"
+                className={`relative font-sans text-sm transition-colors duration-300 after:absolute after:-bottom-1 after:inset-x-0 after:h-px after:origin-center after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:after:scale-x-100 ${
+                  isActive ? "text-gold after:scale-x-100" : "text-navy/80 hover:text-gold"
                 }`}
               >
                 {t(`nav.${item.key}`)}
@@ -73,8 +73,8 @@ export function Header() {
                 key={item.key}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className={`font-sans text-base ${
-                  pathname === item.href ? "text-gold" : "text-navy/80"
+                className={`font-sans text-base transition-colors duration-300 ${
+                  pathname === item.href ? "text-gold" : "text-navy/80 hover:text-gold"
                 }`}
               >
                 {t(`nav.${item.key}`)}

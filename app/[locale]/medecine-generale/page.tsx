@@ -5,6 +5,7 @@ import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Card } from "@/components/ui/Card";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Stagger";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { ContentSection } from "@/components/ui/ContentSection";
 import { StepsSection } from "@/components/ui/StepsSection";
@@ -61,13 +62,13 @@ export default async function GeneralMedicinePage({
           <h2 className="font-serif text-2xl text-navy sm:text-3xl">
             {t("services.title")}
           </h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2">
+          <StaggerGroup className="mt-10 grid gap-6 sm:grid-cols-2">
             {items.map((item, i) => (
-              <FadeIn key={item.title} delay={i * 0.08}>
+              <StaggerItem key={item.title}>
                 <Card icon={icons[i]} title={item.title} description={item.description} />
-              </FadeIn>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </Container>
       </section>
 

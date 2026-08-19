@@ -34,3 +34,18 @@ body {
 html[dir="rtl"] body {
   font-size: 1.02rem;
 }
+
+/* Respect the user's OS-level motion preference for all CSS-driven
+   transitions/animations (hover scale, glow, underline reveal, FAQ
+   chevron, etc). Framer Motion's own animations are handled separately
+   via <MotionConfig reducedMotion="user"> in the root layout. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Card } from "@/components/ui/Card";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { StaggerGroup, StaggerItem } from "@/components/ui/Stagger";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 import { Faq } from "@/components/ui/Faq";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -68,9 +69,9 @@ export default async function AboutPage({
               <h2 className="font-serif text-2xl text-navy sm:text-3xl">
                 {t("diplomas.title")}
               </h2>
-              <div className="mt-5 flex flex-col gap-3">
-                {diplomas.map((item, i) => (
-                  <FadeIn key={item} delay={i * 0.06}>
+              <StaggerGroup className="mt-5 flex flex-col gap-3" staggerDelay={0.06}>
+                {diplomas.map((item) => (
+                  <StaggerItem key={item}>
                     <div className="flex items-start gap-3 rounded-xl border border-navy/10 bg-white/70 p-4">
                       <GraduationCap
                         size={20}
@@ -79,9 +80,9 @@ export default async function AboutPage({
                       />
                       <span className="text-sm leading-relaxed text-navy/80">{item}</span>
                     </div>
-                  </FadeIn>
+                  </StaggerItem>
                 ))}
-              </div>
+              </StaggerGroup>
             </div>
           </FadeIn>
         </Container>
@@ -107,13 +108,13 @@ export default async function AboutPage({
               {t("whyChoose.title")}
             </h2>
           </FadeIn>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2">
+          <StaggerGroup className="mt-10 grid gap-6 sm:grid-cols-2">
             {whyChooseItems.map((item, i) => (
-              <FadeIn key={item.title} delay={i * 0.08}>
+              <StaggerItem key={item.title}>
                 <Card icon={whyChooseIcons[i]} title={item.title} description={item.text} />
-              </FadeIn>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </Container>
       </section>
 

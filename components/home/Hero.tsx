@@ -1,9 +1,9 @@
 import { useLocale, useTranslations } from "next-intl";
-import Image from "next/image";
 import type { Locale } from "@/i18n/routing";
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { FadeIn } from "@/components/ui/FadeIn";
+import { ParallaxImage } from "@/components/ui/ParallaxImage";
 import { getOlamkalUrl } from "@/lib/olamkal";
 
 export function Hero() {
@@ -35,16 +35,14 @@ export function Hero() {
         </FadeIn>
 
         <FadeIn delay={0.15}>
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl border border-navy/10 shadow-xl">
-            <Image
-              src="/images/home-hero.jpg"
-              alt={t("imageCaption")}
-              fill
-              priority
-              sizes="(min-width: 1024px) 28rem, 90vw"
-              className="object-cover object-[78%_22%]"
-            />
-          </div>
+          <ParallaxImage
+            src="/images/home-hero.jpg"
+            alt={t("imageCaption")}
+            priority
+            sizes="(min-width: 1024px) 28rem, 90vw"
+            className="mx-auto aspect-[4/5] w-full max-w-md rounded-3xl border border-navy/10 shadow-xl"
+            imgClassName="object-[78%_22%]"
+          />
         </FadeIn>
       </Container>
     </section>

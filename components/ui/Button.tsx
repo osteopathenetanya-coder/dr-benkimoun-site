@@ -5,14 +5,14 @@ type Variant = "primary" | "outline" | "ghost";
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-gold text-navy hover:bg-gold-light shadow-sm hover:shadow-md",
+    "bg-gold text-navy hover:bg-gold-light shadow-sm hover:shadow-[0_10px_28px_-8px_rgba(201,161,90,0.55)]",
   outline:
     "border border-navy/30 text-navy hover:border-gold hover:bg-gold/10",
   ghost: "text-navy hover:text-gold",
 };
 
 const baseClasses =
-  "inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 font-sans text-sm font-medium tracking-wide transition-all duration-300";
+  "inline-flex items-center justify-center gap-2 rounded-full px-7 py-3 font-sans text-sm font-medium tracking-wide transition-all duration-300 ease-out hover:scale-[1.025] active:scale-[0.97]";
 
 type ButtonProps = {
   href?: string;

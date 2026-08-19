@@ -34,7 +34,7 @@ export function Footer() {
               <Link
                 key={item.key}
                 href={item.href}
-                className="text-sm text-ivory/75 transition-colors hover:text-gold"
+                className="text-sm text-ivory/75 transition-colors duration-300 hover:text-gold"
               >
                 {t(`nav.${item.key}`)}
               </Link>
@@ -52,7 +52,10 @@ export function Footer() {
           </div>
           <div className="mt-3 flex items-center gap-3 text-sm text-ivory/75">
             <Phone size={18} strokeWidth={1.5} className="shrink-0 text-gold" />
-            <a href={`tel:${t("footer.phone").replace(/\s/g, "")}`} className="hover:text-gold">
+            <a
+              href={`tel:${t("footer.phone").replace(/\s/g, "")}`}
+              className="transition-colors duration-300 hover:text-gold"
+            >
               {t("footer.phone")}
             </a>
           </div>
