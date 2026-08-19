@@ -1,0 +1,570 @@
+{
+  "common": {
+    "siteName": "Dr Mayer Benkimoun",
+    "tagline": "General Practitioner in Netanya",
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "generalMedicine": "General Medicine",
+      "aestheticMedicine": "Aesthetic Medicine",
+      "nutrition": "Nutrition & Wellness",
+      "contact": "Contact"
+    },
+    "cta": {
+      "bookAppointment": "Book an Appointment",
+      "learnMore": "Learn More",
+      "contactUs": "Contact Us",
+      "callUs": "Call the Practice",
+      "back": "Back"
+    },
+    "footer": {
+      "description": "Attentive general medicine, complemented by expertise in nutrition and aesthetic medicine, at the practice or at home.",
+      "addressLabel": "Address",
+      "address": "10 Hareout, Netanya",
+      "phoneLabel": "Phone",
+      "phone": "054 600 7752",
+      "rights": "All rights reserved.",
+      "sitemap": "Sitemap"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "General, aesthetic & nutritional medicine in Netanya",
+      "title": "French-style medicine, human and attentive",
+      "subtitle": "Dr Mayer Benkimoun welcomes you in Netanya for comprehensive medical care, from infants to the elderly — at the practice or at home.",
+      "cta": "Book an Appointment",
+      "ctaSecondary": "Discover the Practice",
+      "imageCaption": "Dr Mayer Benkimoun during a consultation"
+    },
+    "experience": {
+      "title": "Over 30 Years of Medical Experience",
+      "text": "Trained and long established in France, Dr Benkimoun brings a wealth of general practice experience, combined with attentive listening and clear explanations — what his patients readily call 'French-style medicine'."
+    },
+    "expertise": {
+      "title": "Our Areas of Expertise",
+      "subtitle": "Comprehensive care, from everyday medical follow-up to aesthetic and nutritional treatments.",
+      "items": [
+        {
+          "title": "Aesthetic Medicine",
+          "description": "Facial rejuvenation and enhancement using gentle, proven techniques."
+        },
+        {
+          "title": "Botox Injections",
+          "description": "Softening of expression lines for a natural, harmonious result."
+        },
+        {
+          "title": "Hyaluronic Acid",
+          "description": "Filling and volumising treatments to refine facial contours with precision."
+        },
+        {
+          "title": "Nutrition",
+          "description": "Personalised medical nutrition coaching, combined with acupuncture and auriculotherapy."
+        },
+        {
+          "title": "General Medicine",
+          "description": "Comprehensive medical follow-up, prevention, diagnosis and treatment for the whole family, at the practice or at home."
+        }
+      ]
+    },
+    "approach": {
+      "title": "Our Philosophy",
+      "text": "Every patient deserves time, attention and clear explanations. Dr Benkimoun takes the time to understand your needs before offering personalised care, whether for routine medical follow-up, nutritional support, or an aesthetic treatment."
+    },
+    "ctaFinal": {
+      "title": "Ready to Book an Appointment?",
+      "text": "Consultations at the practice, 10 Hareout, Netanya, or at home on request.",
+      "cta": "Book an Appointment"
+    }
+  },
+  "about": {
+    "title": "About Dr Benkimoun",
+    "intro": "A specialist in general medicine, Dr Mayer Benkimoun practised for many years in France before settling in Netanya, where he built a practice grounded in the principles that have defined his entire career: clinical rigour, attentive listening and availability. As an English and French-speaking doctor in Netanya, he now cares for a genuinely international patient base — French families who have settled in Israel, English-speaking residents and Israeli patients alike — in their own language, without compromising on medical standards. Over more than thirty years, his practice has broadened into a dual expertise in medical nutrition and aesthetic medicine, allowing him to offer coordinated, whole-person care rather than fragmented treatment. Whether for a routine check-up, a nutritional programme or an aesthetic procedure, every patient receives the same unhurried attention and the same clear explanations. His patients often sum it up simply as 'French-style medicine' — a shorthand for closeness, trust and old-fashioned bedside manner.",
+    "journey": {
+      "title": "Professional Background",
+      "text": "After a long career in France, where he developed an attentive and rigorous general practice, Dr Benkimoun now practises in Netanya, a city home to a large French-speaking community. He treats patients of all ages, from infants to the elderly, both at the practice and at home. His path also led him to specialise in nutrition, acupuncture, auriculotherapy and aesthetic medicine, so that he could offer his patients comprehensive care rather than referring them out to multiple specialists."
+    },
+    "approach": {
+      "title": "A Personalised, Caring Approach",
+      "text": "'French-style medicine' is above all a matter of time and listening. Dr Benkimoun takes care to explain every diagnosis, treatment and recommendation, so that his patients understand and take an active role in their health. This human approach is present in every consultation, whether it concerns routine medical follow-up, nutritional support, or an aesthetic treatment."
+    },
+    "diplomas": {
+      "title": "Qualifications & Training",
+      "items": [
+        "Doctorate in General Medicine",
+        "Postgraduate Diploma (DIU) in Morphological and Anti-Ageing Medicine",
+        "Training in Medical Nutrition",
+        "Training in Acupuncture and Auriculotherapy"
+      ]
+    },
+    "whyChoose": {
+      "title": "Why Choose Dr Benkimoun?",
+      "items": [
+        {
+          "title": "French & English-speaking doctor in Netanya",
+          "text": "Consultations in French, English or Hebrew, so every diagnosis and treatment is fully understood, with no language barrier."
+        },
+        {
+          "title": "Over 30 Years of Experience",
+          "text": "A proven medical practice built in France and continued in Israel, grounded in rigour and genuine care."
+        },
+        {
+          "title": "Comprehensive Care",
+          "text": "General medicine, nutrition and aesthetic medicine brought together under one practitioner, for consistent, coordinated follow-up."
+        },
+        {
+          "title": "Home Visits",
+          "text": "For patients unable to travel, Dr Benkimoun visits them directly at home, in Netanya and the surrounding area."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Does Dr Benkimoun speak English?",
+          "answer": "Yes. Dr Benkimoun is a French-trained doctor based in Netanya who consults comfortably in English, French or Hebrew, depending on your preference."
+        },
+        {
+          "question": "How do I book an appointment with Dr Benkimoun?",
+          "answer": "You can book directly online using the 'Book an Appointment' button on any page of this site, or call the practice on 054 600 7752."
+        },
+        {
+          "question": "Is the practice accepting new patients?",
+          "answer": "Yes, Dr Benkimoun's practice in Netanya welcomes new patients for general medicine follow-up, nutritional support or aesthetic medicine consultations."
+        },
+        {
+          "question": "Are home visits available to all patients?",
+          "answer": "Home visits are offered in Netanya and the surrounding area, particularly for elderly or less mobile patients. Contact the practice to check availability for your address."
+        }
+      ]
+    }
+  },
+  "generalMedicine": {
+    "title": "General Medicine",
+    "intro": "Dr Mayer Benkimoun provides comprehensive general medicine care in Netanya for the whole family, from infants to the elderly. As an English and French-speaking general practitioner, he consults in English, French or Hebrew, at the practice on 10 Hareout Street or at home. His approach is grounded in hands-on, practical medicine that pays close attention to both symptoms and the patient's wider circumstances: prevention, screening, diagnosis and treatment of everyday conditions, alongside long-term management of chronic illness. Drawing on more than thirty years of experience built in France and continued in Israel, Dr Benkimoun favours an approach his patients readily call 'French-style medicine' — time to listen, clear explanations of every diagnosis, and a relationship of trust built over the long term. Whether you are looking for a family doctor in Netanya, a medical opinion for a child, or ongoing management of a chronic condition, the practice welcomes you with the same rigour and the same availability.",
+    "indications": {
+      "title": "When to See Dr Benkimoun",
+      "text": "General medicine covers the full range of everyday health concerns, whether occasional or recurring. Consider booking a consultation for:",
+      "items": [
+        "Acute symptoms: fever, infection, pain, flu or a general decline in condition",
+        "Follow-up of a chronic condition: diabetes, hypertension, high cholesterol, asthma",
+        "Health check-ups and preventive medicine",
+        "Prescription renewals and ongoing treatment monitoring",
+        "Paediatric consultations for infants and children",
+        "A medical opinion before travel or a procedure"
+      ]
+    },
+    "procedure": {
+      "title": "What to Expect During a Consultation",
+      "text": "Every consultation with Dr Benkimoun follows a careful, unhurried process.",
+      "steps": [
+        {
+          "title": "Listening and medical history",
+          "text": "Time is taken to understand your symptoms, your medical history and the context behind your visit, without rushing."
+        },
+        {
+          "title": "Clinical examination",
+          "text": "A thorough physical examination tailored to the reason for your visit, to refine the diagnosis."
+        },
+        {
+          "title": "Explanation and diagnosis",
+          "text": "Dr Benkimoun clearly explains his diagnosis and the treatment options available to you."
+        },
+        {
+          "title": "Treatment and follow-up",
+          "text": "A prescription or referral is drawn up as needed, with a follow-up appointment scheduled to assess its effectiveness."
+        }
+      ]
+    },
+    "services": {
+      "title": "Comprehensive Medical Care",
+      "items": [
+        {
+          "title": "Prevention",
+          "description": "Health check-ups, screenings and personalised advice to preserve your long-term wellbeing."
+        },
+        {
+          "title": "Diagnosis",
+          "description": "Attentive listening and a thorough examination to precisely identify the cause of your symptoms."
+        },
+        {
+          "title": "Treatment",
+          "description": "Treatments tailored to each patient, clearly explained, with regular follow-up on their effectiveness."
+        },
+        {
+          "title": "Care for the Whole Family",
+          "description": "From infants to the elderly, attentive care at every stage of life."
+        }
+      ]
+    },
+    "homeVisits": {
+      "title": "Home Visits Available",
+      "text": "Because travelling isn't always possible, Dr Benkimoun visits patients at home in Netanya and the surrounding area for consultations and follow-up, with the same rigour as at the practice. This service is particularly valued by elderly patients, those with reduced mobility, or anyone temporarily unable to travel. Home visits can be scheduled in advance or arranged quickly depending on the urgency of the situation."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Do I need an appointment for a general medicine consultation?",
+          "answer": "Yes, it's recommended to book in advance, either online or by phone, to ensure enough consultation time is set aside for your situation."
+        },
+        {
+          "question": "Does Dr Benkimoun see children and infants?",
+          "answer": "Yes, Dr Benkimoun provides medical care for the whole family, from infants to the elderly, for both one-off consultations and ongoing follow-up."
+        },
+        {
+          "question": "Are home visits priced differently?",
+          "answer": "Home visits are subject to a separate fee structure. Contact the practice to check the terms and availability for your area."
+        },
+        {
+          "question": "What languages are spoken during consultations?",
+          "answer": "As an English and French-speaking doctor in Netanya, Dr Benkimoun sees patients in English, French and Hebrew, according to preference."
+        }
+      ]
+    }
+  },
+  "aestheticMedicine": {
+    "title": "Aesthetic Medicine",
+    "intro": "Holding a postgraduate diploma in aesthetic medicine (DIU in Morphological and Anti-Ageing Medicine), Dr Mayer Benkimoun offers facial rejuvenation and enhancement treatments in Netanya, built on gentle, precise and proven techniques. As an aesthetic doctor in Netanya, he takes a medical approach above all: every protocol — Botox injections, hyaluronic acid, peeling, mesolift or Filorga and Radiesse techniques — begins with a thorough consultation, to achieve a natural, harmonious result that respects your features. Rather than offering standardised aesthetic medicine, Dr Benkimoun draws on his experience as a general practitioner to assess each patient as a whole before recommending a tailored protocol. Whether you want to soften expression lines, redefine a facial contour, or simply restore your skin's radiance, every treatment takes place at the practice on 10 Hareout Street in Netanya, in a reassuring and confidential setting. Tiered pricing and group rates are available for treatments booked together.",
+    "indications": {
+      "title": "Who Can Benefit from Aesthetic Medicine?",
+      "text": "Aesthetic medicine is suited to anyone wishing to soften the visible signs of ageing or refresh their appearance, without seeking to transform it. An initial consultation assesses your skin, your facial volumes and your expectations, to determine the techniques best suited to you — whether this is your first treatment or part of regular maintenance."
+    },
+    "treatments": {
+      "title": "Our Techniques",
+      "items": [
+        {
+          "title": "Botox",
+          "description": "Softening of expression lines (forehead, frown lines, eye contour) for a natural result.",
+          "href": "/medecine-esthetique/botox"
+        },
+        {
+          "title": "Hyaluronic Acid",
+          "description": "Filling of folds and volumising treatments to redefine cheekbones, lips and facial contours.",
+          "href": "/medecine-esthetique/acide-hyaluronique"
+        },
+        {
+          "title": "Peeling",
+          "description": "Renewed skin radiance and improved texture."
+        },
+        {
+          "title": "Mesolift",
+          "description": "Deep revitalisation of the face and neck for plumper, luminous skin."
+        },
+        {
+          "title": "Filorga & Radiesse Techniques",
+          "description": "Reference protocols for biorevitalisation and structural facial filling."
+        }
+      ]
+    },
+    "procedure": {
+      "title": "What Happens During a Session",
+      "text": "Every aesthetic treatment follows a careful protocol, from the initial consultation through to post-treatment follow-up.",
+      "steps": [
+        {
+          "title": "Consultation and aesthetic assessment",
+          "text": "Analysis of your face, your expectations and your medical history, to define a protocol tailored to you."
+        },
+        {
+          "title": "The treatment itself",
+          "text": "The procedure is carried out at the practice under strict hygiene standards, with your comfort a constant priority."
+        },
+        {
+          "title": "Aftercare advice",
+          "text": "Precise recommendations are given to help you get the most out of your results and make them last."
+        },
+        {
+          "title": "Follow-up and adjustments",
+          "text": "A review appointment may be offered to assess the result and, if needed, refine it further."
+        }
+      ]
+    },
+    "zones": {
+      "title": "Treated Areas",
+      "items": [
+        "Forehead lines",
+        "Frown lines",
+        "Eye contour",
+        "Naso-labial folds",
+        "Marionette lines",
+        "Mouth and lip contour",
+        "Cheekbones",
+        "Tear trough",
+        "Hollow under-eye circles",
+        "Nasal bridge",
+        "Facial oval",
+        "Back of hands",
+        "Face and neck (skinbooster / mesolift)"
+      ]
+    },
+    "precautions": {
+      "title": "Precautions and Contraindications",
+      "text": "Like any medical procedure, aesthetic treatments require a prior assessment. Certain situations call for particular caution or temporarily rule out a treatment:",
+      "items": [
+        "Pregnancy and breastfeeding",
+        "Active infection or inflammation in the treatment area",
+        "Certain blood-thinning medications",
+        "A history of allergy to injectable products",
+        "Unstable autoimmune conditions"
+      ]
+    },
+    "pricing": {
+      "title": "Tiered Pricing",
+      "text": "Tiered pricing is available depending on the number of areas treated, along with group rates for parties of 3 or more. Feel free to contact us for a personalised quote."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Do aesthetic treatments give a natural-looking result?",
+          "answer": "Yes, this is a priority for Dr Benkimoun: every protocol aims for a discreet, harmonious result that respects your features rather than altering them."
+        },
+        {
+          "question": "Are aesthetic treatments painful?",
+          "answer": "Most treatments performed at the practice are well tolerated, with minimal, short-lived discomfort. Options are available to reduce sensation during injections."
+        },
+        {
+          "question": "How long does a session take?",
+          "answer": "Depending on the treatment, a session typically takes between 20 and 45 minutes, including the initial consultation."
+        },
+        {
+          "question": "Do you offer group rates?",
+          "answer": "Yes, tiered pricing is available for groups of 3 or more booking the same treatment, along with discounts based on the number of areas treated."
+        }
+      ]
+    }
+  },
+  "botox": {
+    "title": "Botox Injections in Netanya",
+    "backLink": "Aesthetic Medicine",
+    "intro": "Botox injections are among the most requested aesthetic treatments at Dr Mayer Benkimoun's practice in Netanya. This technique softens expression lines — forehead lines, frown lines between the brows, crow's feet at the corner of the eyes — by temporarily relaxing the muscles responsible for forming them. Performed by an experienced doctor, these Botox injections in Netanya deliver a natural result: the face stays mobile and expressive, with no frozen look. Dr Benkimoun, who holds a diploma in aesthetic medicine, always adapts the dose and injection points to each patient's anatomy and expectations, following a dedicated consultation. Popular with Israeli patients and the country's French and English-speaking communities alike, this quick, low-commitment treatment fits easily into a busy schedule, with no downtime required. Below you'll find the indications for Botox, what to expect during a session, the expected results, and the precautions to be aware of.",
+    "indications": {
+      "title": "Treated Areas and Indications",
+      "text": "Botox is indicated for softening expression lines in the upper third of the face, caused by repeated facial muscle movement:",
+      "items": [
+        "Forehead lines",
+        "Frown lines (between the brows)",
+        "Crow's feet (eye contour)",
+        "Brow lines and a lifted brow effect (eye area rejuvenation)",
+        "Fine lines around the chin and upper lip, to discuss during your consultation"
+      ]
+    },
+    "procedure": {
+      "title": "What Happens During a Botox Session",
+      "text": "A Botox session takes place in several stages, from assessment through to injection.",
+      "steps": [
+        {
+          "title": "Initial consultation",
+          "text": "Your face is assessed at rest and in movement, alongside your expectations and medical history."
+        },
+        {
+          "title": "Preparation",
+          "text": "The skin is cleansed and disinfected; a cold pack or numbing cream may be applied depending on your sensitivity."
+        },
+        {
+          "title": "Injection",
+          "text": "Using very fine needles, the product is injected at the precise points identified during the consultation. The session takes around 15 to 20 minutes."
+        },
+        {
+          "title": "Aftercare recommendations",
+          "text": "A few simple guidelines are given: avoiding lying down and massaging the treated area for a few hours after the injection."
+        }
+      ]
+    },
+    "results": {
+      "title": "Expected Results",
+      "text": "Botox doesn't take effect immediately: the first results typically appear between 3 and 7 days after the injection, with the full effect reached around day 15. The resulting muscle relaxation visibly softens expression lines while preserving the face's natural mobility. Results last on average 4 to 6 months, before a gradual return to the original muscle movement. Regular treatments often allow sessions to be spaced further apart over time."
+    },
+    "precautions": {
+      "title": "Precautions and Contraindications",
+      "text": "Botox injections are contraindicated or not advised in certain situations, which are systematically assessed during the consultation. Mild, temporary side effects can occur: redness, slight swelling or a small bruise at the injection site, which clear up within a few days.",
+      "items": [
+        "Pregnancy and breastfeeding",
+        "Neuromuscular disorders (myasthenia gravis, Lambert-Eaton syndrome)",
+        "Active infection in the treatment area",
+        "Known allergy to any component of the product",
+        "Certain medications, which should be mentioned during the consultation"
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Are Botox injections painful?",
+          "answer": "The sensation is generally described as a light pinch, well tolerated by most patients. The session itself is quick, which further limits any discomfort."
+        },
+        {
+          "question": "How long does the effect of Botox last?",
+          "answer": "The effect lasts on average between 4 and 6 months depending on the treated area and each patient's metabolism, before gradually returning to baseline."
+        },
+        {
+          "question": "Is the result visible right away?",
+          "answer": "No, the effect develops gradually, with the optimal result typically seen between 10 and 15 days after the injection."
+        },
+        {
+          "question": "Can I go back to my normal activities right after the session?",
+          "answer": "Yes, Botox injections require no downtime. It's simply recommended to avoid lying down or massaging the treated area for a few hours after the session."
+        }
+      ]
+    },
+    "related": {
+      "title": "Hyaluronic Acid",
+      "text": "Filling of folds and volumising treatments, complementary to Botox.",
+      "href": "/medecine-esthetique/acide-hyaluronique"
+    }
+  },
+  "acideHyaluronique": {
+    "title": "Hyaluronic Acid Injections in Netanya",
+    "backLink": "Aesthetic Medicine",
+    "intro": "Hyaluronic acid is a molecule naturally present in the skin, and injections of it can restore lost volume, provide deep hydration, and redefine certain facial contours. At Dr Mayer Benkimoun's practice in Netanya, these hyaluronic acid injections are used both for pronounced folds (naso-labial folds, marionette lines) and for facial volume — cheekbones, lips, the facial oval — as well as more delicate areas such as the tear trough. Unlike Botox, which acts on the muscles, hyaluronic acid fills and restores volume: the two techniques are, in fact, often used together within the same rejuvenation protocol. Biocompatible and fully resorbable, this product offers a progressive, reversible result, making it particularly well suited to a first step into aesthetic medicine. Every injection is preceded by a dedicated consultation, to determine together the amount of product and the areas to treat based on your facial structure and expectations.",
+    "indications": {
+      "title": "Treated Areas and Indications",
+      "text": "Hyaluronic acid injections can treat a wide range of areas across the face and hands:",
+      "items": [
+        "Naso-labial folds and marionette lines",
+        "Lip volume and mouth contour",
+        "Cheekbones and facial oval",
+        "Tear trough and hollow under-eye circles",
+        "Nasal bridge (non-surgical rhinoplasty)",
+        "Back of the hands"
+      ]
+    },
+    "procedure": {
+      "title": "What Happens During a Session",
+      "text": "Hyaluronic acid injections follow a precise protocol, from consultation through to checking the final result.",
+      "steps": [
+        {
+          "title": "Consultation and facial assessment",
+          "text": "Your facial volumes and expectations are assessed, to select the product and texture of hyaluronic acid best suited to you."
+        },
+        {
+          "title": "Local anaesthesia",
+          "text": "A numbing cream may be applied to limit any sensation during the injection, particularly around the lips."
+        },
+        {
+          "title": "Injection",
+          "text": "The product is injected using a fine needle or cannula, depending on the area treated, with immediate shaping for a natural-looking result."
+        },
+        {
+          "title": "Checking the result",
+          "text": "The result is reviewed with you at the end of the session; a small adjustment can be made if needed."
+        }
+      ]
+    },
+    "results": {
+      "title": "Expected Results",
+      "text": "The result of hyaluronic acid injections is visible immediately after the session, with the final volume settling in over the following days once any initial mild swelling subsides. Depending on the area treated and the product used, the effect lasts on average between 6 and 18 months. The product is then gradually and naturally reabsorbed, leaving no trace, which allows the treatment to be adjusted over time to suit your wishes."
+    },
+    "precautions": {
+      "title": "Precautions and Contraindications",
+      "text": "Hyaluronic acid injections are contraindicated or not advised in certain situations. Mild swelling, redness or a small bruise may appear at the injection site; these effects are temporary and usually clear up within a few days.",
+      "items": [
+        "Pregnancy and breastfeeding",
+        "Active skin infection in the treatment area",
+        "Known allergy to hyaluronic acid",
+        "Bleeding disorders or unstable blood-thinning treatment",
+        "Active flare-up of an autoimmune condition"
+      ]
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is hyaluronic acid a natural product?",
+          "answer": "Injectable hyaluronic acid is a biocompatible, laboratory-made molecule that replicates the one naturally present in the skin. It is fully reabsorbed by the body."
+        },
+        {
+          "question": "What's the difference between hyaluronic acid and Botox?",
+          "answer": "Botox relaxes the muscles responsible for expression lines, while hyaluronic acid fills volume and folds. The two techniques are often used together."
+        },
+        {
+          "question": "How long does the result last?",
+          "answer": "Depending on the area and product used, the effect generally lasts between 6 and 18 months, before a gradual, natural reabsorption."
+        },
+        {
+          "question": "Is the result reversible?",
+          "answer": "Yes, this is one of the advantages of hyaluronic acid: the product reabsorbs naturally over time, and in some cases can be dissolved more quickly if needed."
+        }
+      ]
+    },
+    "related": {
+      "title": "Botox Injections",
+      "text": "Softening of expression lines, complementary to hyaluronic acid.",
+      "href": "/medecine-esthetique/botox"
+    }
+  },
+  "nutrition": {
+    "title": "Nutrition & Wellness",
+    "intro": "Drawing on extensive experience in medical nutrition, Dr Mayer Benkimoun offers personalised nutritional support in Netanya, combined with complementary approaches such as acupuncture and auriculotherapy. This nutrition and wellness service in Netanya is for anyone looking to achieve a lasting dietary balance — weight loss, rebalancing your diet, managing a metabolic condition, or simply wanting to better understand your own eating habits. Unlike a standard nutrition coaching programme, Dr Benkimoun's approach draws on his expertise as a general practitioner: every programme takes into account your overall health, your medical history and your genuine goals, without generic diets or unrealistic promises. Acupuncture and auriculotherapy complement this approach, particularly to support appetite management, smoking cessation or stress management. All consultations take place at the practice on 10 Hareout Street in Netanya, in English, French or Hebrew.",
+    "indications": {
+      "title": "Who Is This For?",
+      "text": "Dr Benkimoun's nutritional support is particularly suited to people dealing with:",
+      "items": [
+        "Being overweight or struggling to stabilise weight loss",
+        "A poor diet or digestive issues",
+        "Diabetes, high cholesterol or another metabolic condition",
+        "Sports preparation or a fitness goal",
+        "Smoking cessation, supported by auriculotherapy",
+        "A need for overall rebalancing (diet, stress, sleep)"
+      ]
+    },
+    "services": {
+      "title": "Our Approaches",
+      "items": [
+        {
+          "title": "Medical Nutrition Coaching",
+          "description": "Personalised support to achieve a lasting dietary balance, tailored to your lifestyle and health goals."
+        },
+        {
+          "title": "Acupuncture",
+          "description": "A complementary practice to relieve certain conditions and support overall balance in the body."
+        },
+        {
+          "title": "Auriculotherapy",
+          "description": "A gentle technique, notably used to support smoking cessation and weight management."
+        }
+      ]
+    },
+    "procedure": {
+      "title": "How the Programme Works",
+      "text": "Nutritional support begins with a complete assessment: eating habits, medical history, goals and lifestyle constraints. Based on this, Dr Benkimoun builds a personalised, realistic programme, reviewed regularly during follow-up consultations. Acupuncture and auriculotherapy can be included from the first consultation or introduced later, according to your specific needs."
+    },
+    "results": {
+      "title": "Expected Results",
+      "text": "The goal is not rapid weight loss but a lasting change in eating habits, respectful of your own pace and overall health. The first effects are usually felt within the first few weeks — more energy, better digestion, improved sleep — while changes in weight or metabolic markers unfold over a follow-up period of several months."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Do I need to follow a strict diet with this programme?",
+          "answer": "No, Dr Benkimoun's approach favours a lasting, personalised rebalancing of your diet rather than a standardised restrictive diet."
+        },
+        {
+          "question": "Is acupuncture painful?",
+          "answer": "No, the needles used are very fine and the sensation is generally described as mild, or even unnoticeable for many patients."
+        },
+        {
+          "question": "How many sessions are needed to see results?",
+          "answer": "This varies from person to person, but an initial assessment is usually visible after 4 to 6 weeks of regular follow-up."
+        },
+        {
+          "question": "Can auriculotherapy help with quitting smoking?",
+          "answer": "Yes, auriculotherapy is commonly used to support smoking cessation, alongside the patient's own personal commitment to quitting."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Dr Benkimoun's practice welcomes you at 10 Hareout Street, Netanya. Home visit appointments are also available.",
+    "addressLabel": "Address",
+    "address": "10 Hareout, Netanya",
+    "phoneLabel": "Phone",
+    "phone": "054 600 7752",
+    "mapPlaceholder": "Map — 10 Hareout, Netanya",
+    "cta": "Book an Appointment Online",
+    "hoursLabel": "Consultations",
+    "hours": "At the practice or at home, by appointment"
+  }
+}

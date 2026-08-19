@@ -1,0 +1,570 @@
+{
+  "common": {
+    "siteName": "Dr Mayer Benkimoun",
+    "tagline": "Médecin généraliste à Netanya",
+    "nav": {
+      "home": "Accueil",
+      "about": "À propos",
+      "generalMedicine": "Médecine générale",
+      "aestheticMedicine": "Médecine esthétique",
+      "nutrition": "Nutrition & bien-être",
+      "contact": "Contact"
+    },
+    "cta": {
+      "bookAppointment": "Prendre rendez-vous",
+      "learnMore": "En savoir plus",
+      "contactUs": "Nous contacter",
+      "callUs": "Appeler le cabinet",
+      "back": "Retour"
+    },
+    "footer": {
+      "description": "Une médecine générale à l'écoute, complétée par une expertise en nutrition et en médecine esthétique, au cabinet ou à domicile.",
+      "addressLabel": "Adresse",
+      "address": "10 Hareout, Netanya",
+      "phoneLabel": "Téléphone",
+      "phone": "054 600 7752",
+      "rights": "Tous droits réservés.",
+      "sitemap": "Plan du site"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Médecine générale, esthétique & nutrition à Netanya",
+      "title": "Une médecine à la française, humaine et attentive",
+      "subtitle": "Le Dr Mayer Benkimoun vous accueille à Netanya pour un suivi médical complet, du nourrisson à la personne âgée — au cabinet ou à domicile.",
+      "cta": "Prendre rendez-vous",
+      "ctaSecondary": "Découvrir le cabinet",
+      "imageCaption": "Le Dr Mayer Benkimoun en consultation"
+    },
+    "experience": {
+      "title": "Plus de 30 ans d'expérience médicale",
+      "text": "Formé et longtemps installé en France, le Dr Benkimoun met à votre service une longue expérience de la médecine générale, associée à une pratique attentive de l'écoute et de l'explication — ce que ses patients appellent volontiers « la médecine à la française »."
+    },
+    "expertise": {
+      "title": "Nos domaines d'expertise",
+      "subtitle": "Une prise en charge globale, du suivi médical quotidien aux soins esthétiques et nutritionnels.",
+      "items": [
+        {
+          "title": "Médecine esthétique",
+          "description": "Rajeunissement et embellissement du visage par des techniques douces et éprouvées."
+        },
+        {
+          "title": "Injections de Botox",
+          "description": "Atténuation des rides d'expression pour un résultat naturel et harmonieux."
+        },
+        {
+          "title": "Acide hyaluronique",
+          "description": "Comblement et volumateurs pour redessiner les contours du visage en toute finesse."
+        },
+        {
+          "title": "Nutrition",
+          "description": "Coaching médical nutritionnel personnalisé, associé à l'acupuncture et à l'auriculothérapie."
+        },
+        {
+          "title": "Médecine générale",
+          "description": "Suivi médical complet, prévention, diagnostic et traitement pour toute la famille, au cabinet ou à domicile."
+        }
+      ]
+    },
+    "approach": {
+      "title": "Notre philosophie",
+      "text": "Chaque patient mérite du temps, de l'écoute et des explications claires. Le Dr Benkimoun prend le temps de comprendre vos besoins avant de proposer un accompagnement personnalisé, qu'il s'agisse d'un suivi médical courant, d'un accompagnement nutritionnel ou d'un soin esthétique."
+    },
+    "ctaFinal": {
+      "title": "Prêt à prendre rendez-vous ?",
+      "text": "Consultations au cabinet du 10 Hareout à Netanya, ou à domicile sur demande.",
+      "cta": "Prendre rendez-vous"
+    }
+  },
+  "about": {
+    "title": "À propos du Dr Benkimoun",
+    "intro": "Médecin spécialiste en médecine générale, le Dr Mayer Benkimoun a exercé de longues années en France avant de s'installer à Netanya, où il a fondé un cabinet fidèle aux principes qui ont marqué toute sa carrière : la rigueur clinique, l'écoute et la disponibilité. Médecin francophone à Netanya, il accompagne aujourd'hui une patientèle internationale — familles françaises installées en Israël, résidents anglophones et patients israéliens — dans leur langue, avec la même exigence médicale. Son parcours, riche de plus de trente ans d'expérience, s'est progressivement enrichi d'une double expertise en nutrition médicale et en médecine esthétique, lui permettant de proposer une prise en charge globale plutôt que fragmentée. Que ce soit pour un suivi médical courant, un accompagnement nutritionnel ou un soin esthétique, chaque patient bénéficie du même temps d'écoute et des mêmes explications détaillées. Cette philosophie, ses patients la résument souvent d'une formule : « la médecine à la française », gage de proximité et de confiance.",
+    "journey": {
+      "title": "Parcours professionnel",
+      "text": "Après une longue carrière en France, où il a développé une pratique attentive et rigoureuse de la médecine générale, le Dr Benkimoun exerce aujourd'hui à Netanya, au cœur d'une région prisée par de nombreux francophones. Il y traite des patients de tous âges, du nourrisson à la personne âgée, en cabinet comme à domicile. Son parcours l'a également amené à se spécialiser en nutrition, en acupuncture, en auriculothérapie et en médecine esthétique, afin de proposer une prise en charge globale de ses patients plutôt que de les orienter vers de multiples spécialistes."
+    },
+    "approach": {
+      "title": "Une approche personnalisée et bienveillante",
+      "text": "« La médecine à la française », c'est avant tout une question de temps et d'écoute. Le Dr Benkimoun prend soin d'expliquer chaque diagnostic, chaque traitement et chaque recommandation, pour que ses patients comprennent et soient acteurs de leur santé. Cette approche humaine se retrouve dans chacune de ses consultations, qu'elles portent sur un suivi médical courant, un accompagnement nutritionnel ou un soin esthétique."
+    },
+    "diplomas": {
+      "title": "Diplômes & formations",
+      "items": [
+        "Doctorat en Médecine Générale",
+        "DIU de Médecine Morphologique et Anti-Âge",
+        "Formation en nutrition médicale",
+        "Formation en acupuncture et auriculothérapie"
+      ]
+    },
+    "whyChoose": {
+      "title": "Pourquoi choisir le Dr Benkimoun ?",
+      "items": [
+        {
+          "title": "Médecin francophone à Netanya",
+          "text": "Consultations en français, pour une compréhension claire de chaque diagnostic et de chaque traitement, sans barrière de langue."
+        },
+        {
+          "title": "Plus de 30 ans d'expérience",
+          "text": "Une pratique médicale éprouvée en France puis en Israël, au service d'une médecine rigoureuse et humaine."
+        },
+        {
+          "title": "Une prise en charge globale",
+          "text": "Médecine générale, nutrition et médecine esthétique réunies autour d'un même praticien, pour un suivi cohérent."
+        },
+        {
+          "title": "Visites à domicile",
+          "text": "Pour les patients qui ne peuvent se déplacer, le Dr Benkimoun se rend directement à leur domicile, à Netanya et ses environs."
+        }
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Le Dr Benkimoun parle-t-il français ?",
+          "answer": "Oui. Le Dr Benkimoun est un médecin francophone installé à Netanya, formé et longtemps installé en France. Les consultations peuvent se dérouler en français, en hébreu ou en anglais selon votre préférence."
+        },
+        {
+          "question": "Comment prendre rendez-vous avec le Dr Benkimoun ?",
+          "answer": "Vous pouvez prendre rendez-vous directement en ligne via le bouton « Prendre rendez-vous » présent sur chaque page du site, ou contacter le cabinet par téléphone au 054 600 7752."
+        },
+        {
+          "question": "Le cabinet accepte-t-il de nouveaux patients ?",
+          "answer": "Oui, le cabinet du Dr Benkimoun à Netanya accueille de nouveaux patients, pour un suivi de médecine générale, un accompagnement nutritionnel ou une consultation de médecine esthétique."
+        },
+        {
+          "question": "Les visites à domicile sont-elles disponibles pour tous les patients ?",
+          "answer": "Les visites à domicile sont proposées à Netanya et dans ses environs, en particulier pour les patients âgés ou à mobilité réduite. Contactez le cabinet pour vérifier la disponibilité selon votre adresse."
+        }
+      ]
+    }
+  },
+  "generalMedicine": {
+    "title": "Médecine générale",
+    "intro": "Le Dr Mayer Benkimoun assure un suivi de médecine générale complet à Netanya, pour toute la famille, du nourrisson à la personne âgée. Médecin généraliste francophone, il propose des consultations en français, en hébreu ou en anglais, au cabinet du 10 rue Hareout comme à domicile. Sa pratique s'appuie sur une médecine de terrain, attentive aux symptômes comme au contexte de vie du patient : prévention, dépistage, diagnostic et traitement des pathologies courantes, mais aussi accompagnement des maladies chroniques et suivi au long cours. Fort de plus de trente ans d'expérience acquise en France puis en Israël, le Dr Benkimoun privilégie une approche que ses patients qualifient volontiers de « médecine à la française » : du temps pour écouter, des explications claires sur chaque diagnostic, et une relation de confiance construite dans la durée. Que vous cherchiez un médecin de famille à Netanya, un avis médical pour un enfant ou un suivi régulier pour une pathologie chronique, le cabinet vous accueille avec la même rigueur et la même disponibilité.",
+    "indications": {
+      "title": "Quand consulter le Dr Benkimoun ?",
+      "text": "La médecine générale couvre l'ensemble des motifs de consultation du quotidien, qu'ils soient ponctuels ou récurrents. N'hésitez pas à consulter dans les situations suivantes :",
+      "items": [
+        "Symptômes aigus : fièvre, infection, douleur, grippe ou état général altéré",
+        "Suivi d'une maladie chronique : diabète, hypertension, cholestérol, asthme",
+        "Bilan de santé et médecine préventive",
+        "Renouvellement d'ordonnance et suivi thérapeutique",
+        "Consultation pédiatrique pour les nourrissons et les enfants",
+        "Avis médical avant un voyage ou une intervention"
+      ]
+    },
+    "procedure": {
+      "title": "Déroulement d'une consultation",
+      "text": "Chaque consultation avec le Dr Benkimoun suit une méthode rigoureuse, pensée pour ne rien laisser au hasard.",
+      "steps": [
+        {
+          "title": "Écoute et anamnèse",
+          "text": "Un temps d'échange pour comprendre vos symptômes, vos antécédents et le contexte de votre demande, sans précipitation."
+        },
+        {
+          "title": "Examen clinique",
+          "text": "Un examen physique complet et adapté au motif de consultation, pour affiner le diagnostic."
+        },
+        {
+          "title": "Explications et diagnostic",
+          "text": "Le Dr Benkimoun vous explique clairement son diagnostic et les options de traitement envisageables."
+        },
+        {
+          "title": "Traitement et suivi",
+          "text": "Une ordonnance ou une orientation adaptée est établie, avec un suivi programmé si nécessaire pour évaluer son efficacité."
+        }
+      ]
+    },
+    "services": {
+      "title": "Un suivi médical complet",
+      "items": [
+        {
+          "title": "Prévention",
+          "description": "Bilans de santé, dépistages et conseils personnalisés pour préserver votre bien-être sur le long terme."
+        },
+        {
+          "title": "Diagnostic",
+          "description": "Une écoute attentive et un examen rigoureux pour identifier précisément l'origine de vos symptômes."
+        },
+        {
+          "title": "Traitement",
+          "description": "Des traitements adaptés à chaque patient, expliqués clairement, avec un suivi régulier de leur efficacité."
+        },
+        {
+          "title": "Suivi de toute la famille",
+          "description": "Du nourrisson à la personne âgée, une prise en charge attentive à chaque étape de la vie."
+        }
+      ]
+    },
+    "homeVisits": {
+      "title": "Visites à domicile disponibles",
+      "text": "Parce que le déplacement n'est pas toujours possible, le Dr Benkimoun se rend à votre domicile à Netanya et dans ses environs pour assurer consultations et suivis, avec la même rigueur qu'au cabinet. Ce service est particulièrement apprécié des patients âgés, des personnes à mobilité réduite ou de toute personne dans l'incapacité temporaire de se déplacer. Les visites à domicile peuvent être programmées à l'avance ou organisées rapidement selon l'urgence de la situation."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Faut-il prendre rendez-vous pour une consultation de médecine générale ?",
+          "answer": "Oui, il est recommandé de prendre rendez-vous au préalable, en ligne ou par téléphone, afin de garantir un temps de consultation adapté à votre situation."
+        },
+        {
+          "question": "Le Dr Benkimoun suit-il les enfants et les nourrissons ?",
+          "answer": "Oui, le Dr Benkimoun assure le suivi médical de toute la famille, du nourrisson à la personne âgée, aussi bien pour des consultations ponctuelles que pour un suivi régulier."
+        },
+        {
+          "question": "Les visites à domicile sont-elles facturées différemment ?",
+          "answer": "Les visites à domicile font l'objet d'une tarification spécifique. N'hésitez pas à contacter le cabinet pour connaître les modalités et la disponibilité selon votre secteur."
+        },
+        {
+          "question": "Quelles langues sont parlées lors des consultations ?",
+          "answer": "En tant que médecin francophone à Netanya, le Dr Benkimoun reçoit ses patients en français, en hébreu et en anglais, selon la préférence de chacun."
+        }
+      ]
+    }
+  },
+  "aestheticMedicine": {
+    "title": "Médecine esthétique",
+    "intro": "Diplômé en médecine esthétique (DIU de Médecine Morphologique et Anti-Âge), le Dr Mayer Benkimoun propose à Netanya des soins de rajeunissement et d'embellissement du visage fondés sur des techniques douces, précises et éprouvées. Comme médecin esthétique à Netanya, il privilégie une approche médicale avant tout : chaque protocole — injections de Botox, acide hyaluronique, peeling, mésolift ou techniques Filorga et Radiesse — est précédé d'une consultation approfondie, pour définir un résultat naturel et harmonieux, respectueux de vos traits. Loin d'une médecine esthétique standardisée, le Dr Benkimoun s'appuie sur son expérience de médecin généraliste pour évaluer chaque patient dans sa globalité avant de proposer un protocole personnalisé. Que vous souhaitiez atténuer des rides d'expression, redessiner un contour du visage ou simplement raviver l'éclat de votre peau, chaque soin est réalisé au cabinet du 10 rue Hareout à Netanya, dans un cadre rassurant et confidentiel. Des tarifs dégressifs et des tarifs de groupe sont proposés pour les soins réalisés à plusieurs.",
+    "indications": {
+      "title": "Qui peut bénéficier de la médecine esthétique ?",
+      "text": "La médecine esthétique s'adresse à toute personne souhaitant atténuer les signes du temps ou révéler son visage, sans chercher à le transformer. Une première consultation permet d'évaluer votre peau, vos volumes et vos attentes, afin de définir les techniques les plus adaptées à votre demande — qu'il s'agisse d'un premier soin ou d'un entretien régulier."
+    },
+    "treatments": {
+      "title": "Nos techniques",
+      "items": [
+        {
+          "title": "Botox",
+          "description": "Atténuation des rides d'expression (front, rides du lion, contour des yeux) pour un résultat naturel.",
+          "href": "/medecine-esthetique/botox"
+        },
+        {
+          "title": "Acide hyaluronique",
+          "description": "Comblement des sillons et volumateurs pour redessiner les pommettes, les lèvres et l'ovale du visage.",
+          "href": "/medecine-esthetique/acide-hyaluronique"
+        },
+        {
+          "title": "Peeling",
+          "description": "Renouvellement de l'éclat de la peau et amélioration de sa texture."
+        },
+        {
+          "title": "Mésolift",
+          "description": "Revitalisation en profondeur du visage et du cou pour une peau repulpée et lumineuse."
+        },
+        {
+          "title": "Techniques Filorga & Radiesse",
+          "description": "Des protocoles de référence pour la biorevitalisation et le comblement structurel du visage."
+        }
+      ]
+    },
+    "procedure": {
+      "title": "Déroulement d'une séance",
+      "text": "Chaque soin esthétique suit un protocole rigoureux, de la première consultation au suivi post-traitement.",
+      "steps": [
+        {
+          "title": "Consultation et diagnostic esthétique",
+          "text": "Analyse de votre visage, de vos attentes et de votre histoire médicale, pour définir un protocole sur mesure."
+        },
+        {
+          "title": "Réalisation du soin",
+          "text": "Le geste est réalisé au cabinet, dans des conditions d'hygiène strictes, avec un souci constant de votre confort."
+        },
+        {
+          "title": "Conseils post-soin",
+          "text": "Des recommandations précises vous sont données pour optimiser et prolonger les résultats obtenus."
+        },
+        {
+          "title": "Suivi et ajustements",
+          "text": "Un rendez-vous de contrôle peut être proposé pour évaluer le résultat et, si besoin, l'affiner."
+        }
+      ]
+    },
+    "zones": {
+      "title": "Zones traitées",
+      "items": [
+        "Rides du front",
+        "Rides du lion",
+        "Contour des yeux",
+        "Sillons naso-géniens",
+        "Plis d'amertume",
+        "Contour de bouche et lèvres",
+        "Pommettes",
+        "Vallée des larmes",
+        "Cernes creux",
+        "Arête nasale",
+        "Ovale du visage",
+        "Dos des mains",
+        "Visage et cou (skinbooster / mésolift)"
+      ]
+    },
+    "precautions": {
+      "title": "Précautions et contre-indications",
+      "text": "Comme tout acte médical, les soins esthétiques nécessitent une évaluation préalable. Certaines situations justifient une prudence particulière ou contre-indiquent temporairement un soin :",
+      "items": [
+        "Grossesse et allaitement",
+        "Infection ou inflammation active sur la zone à traiter",
+        "Certains traitements anticoagulants",
+        "Antécédents allergiques aux produits injectables",
+        "Maladies auto-immunes non stabilisées"
+      ]
+    },
+    "pricing": {
+      "title": "Tarifs dégressifs",
+      "text": "Des tarifs dégressifs sont proposés selon le nombre de zones traitées, ainsi que des tarifs de groupe à partir de 3 personnes. N'hésitez pas à nous consulter pour un devis personnalisé."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Les résultats d'un soin esthétique sont-ils naturels ?",
+          "answer": "Oui, c'est une priorité du Dr Benkimoun : chaque protocole vise un résultat discret et harmonieux, qui respecte vos traits plutôt que de les transformer."
+        },
+        {
+          "question": "Un soin esthétique est-il douloureux ?",
+          "answer": "La plupart des soins pratiqués au cabinet sont bien tolérés, avec une sensation d'inconfort minime et de courte durée. Des solutions existent pour limiter la sensation lors des injections."
+        },
+        {
+          "question": "Combien de temps dure une séance ?",
+          "answer": "Selon le soin réalisé, une séance dure généralement entre 20 et 45 minutes, consultation initiale comprise."
+        },
+        {
+          "question": "Proposez-vous des tarifs de groupe ?",
+          "answer": "Oui, des tarifs dégressifs sont proposés à partir de 3 personnes pour un même soin, ainsi que des remises selon le nombre de zones traitées."
+        }
+      ]
+    }
+  },
+  "botox": {
+    "title": "Injections de Botox à Netanya",
+    "backLink": "Médecine esthétique",
+    "intro": "Les injections de Botox font partie des soins de médecine esthétique les plus demandés au cabinet du Dr Mayer Benkimoun à Netanya. Cette technique permet d'atténuer les rides d'expression — rides du front, rides du lion entre les sourcils, pattes d'oie au coin des yeux — en relâchant temporairement les muscles responsables de leur formation. Réalisées par un médecin expérimenté, ces injections de Botox à Netanya offrent un résultat naturel : le visage reste mobile et expressif, sans effet figé. Le Dr Benkimoun, diplômé en médecine esthétique, adapte systématiquement les doses et les points d'injection à l'anatomie et aux attentes de chaque patient, à l'issue d'une consultation dédiée. Recherché aussi bien par des patients israéliens que par la communauté francophone d'Israël, ce soin rapide et peu contraignant s'intègre facilement dans un emploi du temps chargé, sans éviction sociale. Découvrez ci-dessous les indications du Botox, le déroulement d'une séance, les résultats attendus et les précautions à connaître.",
+    "indications": {
+      "title": "Zones traitées et indications",
+      "text": "Le Botox est indiqué pour atténuer les rides d'expression du tiers supérieur du visage, dues aux mouvements répétés des muscles faciaux :",
+      "items": [
+        "Rides du front",
+        "Rides du lion (entre les sourcils)",
+        "Pattes d'oie (contour des yeux)",
+        "Ride du sourcil et effet sourcil relevé (lifting du regard)",
+        "Ridules du menton et de la lèvre supérieure, à discuter en consultation"
+      ]
+    },
+    "procedure": {
+      "title": "Déroulement d'une séance de Botox",
+      "text": "Une séance de Botox se déroule en plusieurs temps, du diagnostic à l'injection.",
+      "steps": [
+        {
+          "title": "Consultation préalable",
+          "text": "Analyse de votre visage au repos et en mouvement, de vos attentes et de vos antécédents médicaux."
+        },
+        {
+          "title": "Préparation",
+          "text": "La peau est nettoyée et désinfectée ; un froid local ou une crème anesthésiante peut être appliqué selon la sensibilité du patient."
+        },
+        {
+          "title": "Injection",
+          "text": "À l'aide d'aiguilles très fines, le produit est injecté aux points précis définis lors de la consultation. La séance dure environ 15 à 20 minutes."
+        },
+        {
+          "title": "Recommandations post-injection",
+          "text": "Quelques consignes simples vous sont données : éviter de vous allonger et de masser la zone pendant les heures suivant l'injection."
+        }
+      ]
+    },
+    "results": {
+      "title": "Résultats attendus",
+      "text": "L'effet du Botox n'est pas immédiat : les premiers résultats apparaissent généralement entre 3 et 7 jours après l'injection, avec un effet optimal atteint vers le 15e jour. Le relâchement musculaire obtenu atténue visiblement les rides d'expression tout en préservant la mobilité naturelle du visage. Les résultats durent en moyenne 4 à 6 mois, avant un retour progressif à la mobilité musculaire initiale. Un renouvellement régulier permet souvent d'espacer les séances dans le temps."
+    },
+    "precautions": {
+      "title": "Précautions et contre-indications",
+      "text": "Les injections de Botox sont contre-indiquées ou déconseillées dans certaines situations, évaluées systématiquement lors de la consultation. Des effets secondaires légers et transitoires peuvent survenir : rougeur, léger œdème ou petit hématome au point d'injection, disparaissant en quelques jours.",
+      "items": [
+        "Grossesse et allaitement",
+        "Maladies neuromusculaires (myasthénie, syndrome de Lambert-Eaton)",
+        "Infection active sur la zone à traiter",
+        "Allergie connue à l'un des composants du produit",
+        "Certains traitements médicamenteux, à signaler en consultation"
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Les injections de Botox sont-elles douloureuses ?",
+          "answer": "La sensation est généralement décrite comme un léger pincement, bien tolérée par la majorité des patients. La séance est rapide, ce qui limite encore l'inconfort."
+        },
+        {
+          "question": "Combien de temps dure l'effet du Botox ?",
+          "answer": "L'effet dure en moyenne entre 4 et 6 mois selon les zones traitées et le métabolisme de chaque patient, avant un retour progressif à la situation initiale."
+        },
+        {
+          "question": "Le résultat est-il visible immédiatement ?",
+          "answer": "Non, l'effet se met en place progressivement, avec un résultat optimal observé entre 10 et 15 jours après l'injection."
+        },
+        {
+          "question": "Peut-on reprendre ses activités immédiatement après la séance ?",
+          "answer": "Oui, les injections de Botox ne nécessitent aucune éviction sociale. Il est simplement recommandé d'éviter de s'allonger ou de masser la zone traitée pendant les heures suivant la séance."
+        }
+      ]
+    },
+    "related": {
+      "title": "Acide hyaluronique",
+      "text": "Comblement des sillons et volumateurs, en complément du Botox.",
+      "href": "/medecine-esthetique/acide-hyaluronique"
+    }
+  },
+  "acideHyaluronique": {
+    "title": "Injections d'acide hyaluronique à Netanya",
+    "backLink": "Médecine esthétique",
+    "intro": "L'acide hyaluronique est une molécule naturellement présente dans la peau, dont les injections permettent de combler les volumes perdus, d'hydrater en profondeur et de redessiner certains contours du visage. Au cabinet du Dr Mayer Benkimoun à Netanya, ces injections d'acide hyaluronique s'adressent aussi bien aux sillons marqués (naso-géniens, plis d'amertume) qu'aux volumes du visage — pommettes, lèvres, ovale — ou à des zones plus délicates comme la vallée des larmes. Contrairement au Botox qui agit sur les muscles, l'acide hyaluronique comble et redonne du volume : les deux techniques sont d'ailleurs souvent complémentaires dans un même protocole de rajeunissement. Biocompatible et résorbable, ce produit offre un résultat progressif et réversible, particulièrement adapté à une première approche de la médecine esthétique. Chaque injection est précédée d'une consultation dédiée, pour définir avec vous la quantité de produit et les zones à traiter en fonction de votre morphologie et de vos attentes.",
+    "indications": {
+      "title": "Zones traitées et indications",
+      "text": "Les injections d'acide hyaluronique permettent de traiter un large éventail de zones du visage et des mains :",
+      "items": [
+        "Sillons naso-géniens et plis d'amertume",
+        "Volume des lèvres et contour de bouche",
+        "Pommettes et ovale du visage",
+        "Vallée des larmes et cernes creux",
+        "Arête nasale (rhinoplastie médicale)",
+        "Dos des mains"
+      ]
+    },
+    "procedure": {
+      "title": "Déroulement d'une séance",
+      "text": "L'injection d'acide hyaluronique suit un protocole précis, de la consultation à la vérification du résultat.",
+      "steps": [
+        {
+          "title": "Consultation et analyse morphologique",
+          "text": "Étude des volumes du visage et de vos attentes, pour choisir le produit et la texture d'acide hyaluronique les plus adaptés."
+        },
+        {
+          "title": "Anesthésie locale",
+          "text": "Une crème anesthésiante peut être appliquée pour limiter la sensation lors de l'injection, notamment au niveau des lèvres."
+        },
+        {
+          "title": "Injection",
+          "text": "Le produit est injecté à l'aide d'une aiguille fine ou d'une canule, selon la zone traitée, avec un modelage immédiat pour un rendu harmonieux."
+        },
+        {
+          "title": "Vérification du résultat",
+          "text": "Le résultat est évalué avec vous en fin de séance ; un léger ajustement peut être proposé si nécessaire."
+        }
+      ]
+    },
+    "results": {
+      "title": "Résultats attendus",
+      "text": "Le résultat des injections d'acide hyaluronique est visible immédiatement après la séance, avec une stabilisation définitive du volume dans les jours suivants, une fois le léger gonflement initial résorbé. Selon la zone traitée et le type de produit utilisé, l'effet dure en moyenne entre 6 et 18 mois. Le produit se résorbe ensuite progressivement et naturellement, sans laisser de trace, ce qui permet d'ajuster le traitement dans le temps selon vos souhaits."
+    },
+    "precautions": {
+      "title": "Précautions et contre-indications",
+      "text": "Les injections d'acide hyaluronique sont contre-indiquées ou déconseillées dans certaines situations. Un léger gonflement, une rougeur ou un petit hématome peuvent apparaître au point d'injection ; ces effets sont transitoires et disparaissent en général en quelques jours.",
+      "items": [
+        "Grossesse et allaitement",
+        "Infection cutanée active sur la zone à traiter",
+        "Allergie connue à l'acide hyaluronique",
+        "Troubles de la coagulation ou traitement anticoagulant non stabilisé",
+        "Maladies auto-immunes en poussée"
+      ]
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "L'acide hyaluronique est-il un produit naturel ?",
+          "answer": "L'acide hyaluronique injecté est une molécule de synthèse biocompatible, reproduisant celle naturellement présente dans la peau. Il est entièrement résorbable par l'organisme."
+        },
+        {
+          "question": "Quelle est la différence entre acide hyaluronique et Botox ?",
+          "answer": "Le Botox détend les muscles responsables des rides d'expression, tandis que l'acide hyaluronique comble les volumes et les sillons. Les deux techniques sont souvent complémentaires."
+        },
+        {
+          "question": "Combien de temps dure le résultat ?",
+          "answer": "Selon la zone et le produit utilisé, l'effet dure généralement entre 6 et 18 mois, avant une résorption progressive et naturelle."
+        },
+        {
+          "question": "Le résultat est-il réversible ?",
+          "answer": "Oui, c'est l'un des atouts de l'acide hyaluronique : le produit se résorbe naturellement avec le temps, et peut, dans certains cas, être dissous plus rapidement si nécessaire."
+        }
+      ]
+    },
+    "related": {
+      "title": "Injections de Botox",
+      "text": "Atténuation des rides d'expression, en complément de l'acide hyaluronique.",
+      "href": "/medecine-esthetique/botox"
+    }
+  },
+  "nutrition": {
+    "title": "Nutrition & bien-être",
+    "intro": "Fort d'une longue expérience en nutrition médicale, le Dr Mayer Benkimoun propose à Netanya un accompagnement nutritionnel personnalisé, associé à des approches complémentaires comme l'acupuncture et l'auriculothérapie. Cette offre de nutrition et bien-être à Netanya s'adresse à toute personne souhaitant retrouver un équilibre alimentaire durable — perte de poids, rééquilibrage alimentaire, accompagnement d'une pathologie métabolique ou simple envie de mieux comprendre son alimentation. Contrairement à un coaching nutritionnel classique, l'accompagnement proposé par le Dr Benkimoun s'appuie sur son expertise de médecin généraliste : chaque programme tient compte de votre état de santé global, de vos antécédents médicaux et de vos objectifs réels, sans régime standardisé ni promesse irréaliste. L'acupuncture et l'auriculothérapie viennent compléter cette approche, notamment pour soutenir la gestion de l'appétit, le sevrage tabagique ou la gestion du stress. Toutes les consultations ont lieu au cabinet du 10 rue Hareout à Netanya, en français, en hébreu ou en anglais.",
+    "indications": {
+      "title": "Pour qui ?",
+      "text": "L'accompagnement nutritionnel du Dr Benkimoun s'adresse notamment aux personnes concernées par :",
+      "items": [
+        "Un surpoids ou une perte de poids difficile à stabiliser",
+        "Un déséquilibre alimentaire ou des troubles digestifs",
+        "Un diabète, un cholestérol élevé ou une autre pathologie métabolique",
+        "Une préparation sportive ou un objectif de forme physique",
+        "Un sevrage tabagique accompagné par l'auriculothérapie",
+        "Un besoin de rééquilibrage global (alimentation, stress, sommeil)"
+      ]
+    },
+    "services": {
+      "title": "Nos approches",
+      "items": [
+        {
+          "title": "Coaching médical nutritionnel",
+          "description": "Un accompagnement personnalisé pour retrouver un équilibre alimentaire durable, adapté à votre mode de vie et à vos objectifs de santé."
+        },
+        {
+          "title": "Acupuncture",
+          "description": "Une pratique complémentaire pour soulager certains troubles et accompagner le rééquilibrage global du corps."
+        },
+        {
+          "title": "Auriculothérapie",
+          "description": "Une technique douce, notamment utilisée en soutien du sevrage tabagique et de la gestion du poids."
+        }
+      ]
+    },
+    "procedure": {
+      "title": "Comment se déroule l'accompagnement",
+      "text": "Le suivi nutritionnel débute par un bilan complet : habitudes alimentaires, antécédents médicaux, objectifs et contraintes de vie. Sur cette base, le Dr Benkimoun établit un programme personnalisé et réaliste, revu régulièrement lors de consultations de suivi. L'acupuncture et l'auriculothérapie peuvent être intégrées au programme dès la première consultation ou proposées en complément, selon vos besoins spécifiques."
+    },
+    "results": {
+      "title": "Résultats attendus",
+      "text": "L'objectif n'est pas une perte de poids rapide mais un changement durable des habitudes alimentaires, respectueux de votre rythme et de votre santé globale. Les premiers effets sont généralement ressentis dès les premières semaines — plus d'énergie, meilleure digestion, sommeil amélioré — tandis que l'évolution du poids ou des marqueurs métaboliques s'inscrit dans un suivi de plusieurs mois."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "items": [
+        {
+          "question": "Faut-il suivre un régime strict avec ce programme ?",
+          "answer": "Non, l'approche du Dr Benkimoun privilégie un rééquilibrage alimentaire durable et personnalisé plutôt qu'un régime restrictif standardisé."
+        },
+        {
+          "question": "L'acupuncture est-elle douloureuse ?",
+          "answer": "Non, les aiguilles utilisées sont très fines et la sensation est généralement décrite comme légère, voire imperceptible pour de nombreux patients."
+        },
+        {
+          "question": "Combien de séances sont nécessaires pour voir des résultats ?",
+          "answer": "Cela dépend de chaque situation, mais un premier bilan est généralement visible après 4 à 6 semaines de suivi régulier."
+        },
+        {
+          "question": "L'auriculothérapie peut-elle aider à arrêter de fumer ?",
+          "answer": "Oui, l'auriculothérapie est fréquemment utilisée en soutien du sevrage tabagique, en complément d'une démarche personnelle de la part du patient."
+        }
+      ]
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Le cabinet du Dr Benkimoun vous accueille au 10 rue Hareout à Netanya. Vous pouvez également prendre rendez-vous pour une visite à domicile.",
+    "addressLabel": "Adresse",
+    "address": "10 Hareout, Netanya",
+    "phoneLabel": "Téléphone",
+    "phone": "054 600 7752",
+    "mapPlaceholder": "Carte — 10 Hareout, Netanya",
+    "cta": "Prendre rendez-vous en ligne",
+    "hoursLabel": "Consultations",
+    "hours": "Au cabinet ou à domicile, sur rendez-vous"
+  }
+}
